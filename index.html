@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Stylish Schedule</title>
+  <style>
+    /* Style for the table */
+    table {
+      width: 70%;
+      border-collapse: collapse;
+      margin: 20px auto;
+      font-family: Arial, sans-serif;
+      box-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+    }
+
+    /* Style for headers */
+    th {
+      background-color: #4CAF50;
+      color: white;
+      padding: 10px;
+      text-align: left;
+      font-size: 1.2em;
+    }
+
+    /* Style for all cells */
+    td {
+      border: 1px solid #ddd;
+      padding: 8px;
+    }
+
+    /* Style for alternating row */
+    tr:nth-child(even) {
+      background-color: #f2f2f2;
+    }
+
+    /* Style for a specific column using colgroup */
+    colgroup col.time-column {
+      background-color: #e0f7fa;
+      font-weight: bold;
+    }
+
+    /* Style for a specific row using class */
+    tr.highlight {
+      background-color: #ffeb3b;
+    }
+  </style>
+</head>
+<body>
+  <h1 style="text-align:center;">My Stylish Schedule</h1>
+
+  <table>
+    <colgroup>
+      <col class="time-column">
+      <col>
+    </colgroup>
+    <tr>
+      <th>Time</th>
+      <th>Event</th>
+    </tr>
+    <tr>
+      <td>7:00 AM</td>
+      <td>Wake up &amp; Morning Exercise</td>
+    </tr>
+    <tr class="highlight">
+      <td>8:00 AM</td>
+      <td>Breakfast</td>
+    </tr>
+    <tr>
+      <td>9:00 AM</td>
+      <td>Online Classes / Work</td>
+    </tr>
+    <tr>
+      <td>12:00 PM</td>
+      <td>Lunch</td>
+    </tr>
+    <tr>
+      <td>1:00 PM</td>
+      <td>Study / Homework</td>
+    </tr>
+    <tr>
+      <td>3:00 PM</td>
+      <td>Break / Snack</td>
+    </tr>
+    <tr>
+      <td>4:00 PM</td>
+      <td>Chores / Errands</td>
+    </tr>
+    <tr>
+      <td>6:00 PM</td>
+      <td>Dinner</td>
+    </tr>
+    <tr>
+      <td>7:00 PM</td>
+      <td>Relax / Entertainment</td>
+    </tr>
+    <tr>
+      <td>9:00 PM</td>
+      <td>Bedtime Prep</td>
+    </tr>
+  </table>
+</body>
+</html>
